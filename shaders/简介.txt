@@ -1,0 +1,27 @@
+adaptive_sharpen_RT
+	自适应锐化
+
+AiUpscale_Fast_2x_Photo
+	放大算法 替换--scale 适合现实类画面
+
+Anime4K_3DGraphics_AA_Upscale_x2_US
+	放大算法 适合游戏类3d画面 带抗锯齿
+
+Anime4K_Deblur_DoG
+	去模糊 适合动漫画面
+
+Anime4K_Restore_CNN_M
+	线条重建 减少上采样产生的伪影 适合动漫画面
+
+guided
+	快速降噪
+
+hdeband
+	高质量去色带
+
+KrigBilateral
+	高质量色度升频 与其他缩放不冲突
+
+
+
+
